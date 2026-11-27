@@ -28,9 +28,9 @@ A responsive personal portfolio website showcasing my web development skills,  a
   2. Open the project folder in VS Code.
   3. Open index.html in your browser.
   ## Live Demo
-
+https://github.com/Akhila123-Sai/my-portfolio.git
   ## GitHub Repository
-
+https://github.com/Akhila123-Sai/my-portfolio
   ## Author
   Akhila Vanam
   Aspiring Junior Web Developer
